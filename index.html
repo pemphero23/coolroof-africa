@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="COOLROOF AFRICA is a Malawi-based climate technology initiative exploring affordable reflective roof coatings and passive ventilation to improve indoor thermal comfort.">
+  <meta name="theme-color" content="#123b32">
+  <title>COOLROOF AFRICA | Cooler Homes, Stronger Communities</title>
+  <style>
+    :root{--green:#123b32;--green2:#1d6652;--lime:#c6e36a;--ink:#18251f;--muted:#64736b;--cream:#f5f7ef;--white:#fff;--line:#e2e9df}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6;background:#fff}
+    a{color:inherit}.wrap{width:min(1120px,92%);margin:auto}.topbar{background:var(--green);color:#eaf2e9;font-size:.88rem;padding:9px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    header{background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line)}nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;letter-spacing:.04em;color:var(--green)}.brand-mark{width:39px;height:39px;border-radius:12px;background:var(--lime);display:grid;place-items:center;font-size:1.2rem}.brand small{display:block;font-size:.66rem;letter-spacing:.16em;color:var(--muted);font-weight:700}.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{text-decoration:none;font-size:.91rem;font-weight:700;color:#33483e}.navlinks a:hover{color:var(--green2)}.nav-cta,.btn{display:inline-block;background:var(--lime);color:var(--green);padding:12px 19px;border-radius:7px;text-decoration:none;font-weight:800;border:0}.menu{display:none;background:none;border:0;font-size:1.5rem}
+    .hero{background:linear-gradient(115deg,rgba(12,49,40,.96),rgba(24,91,69,.88)),radial-gradient(circle at 80% 20%,#8abf62,transparent 35%);color:#fff;padding:92px 0 86px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:50px}.eyebrow{color:var(--lime);font-size:.78rem;font-weight:800;letter-spacing:.17em;text-transform:uppercase}.hero h1{font-size:clamp(2.6rem,6vw,4.7rem);line-height:1.04;letter-spacing:-.045em;margin:17px 0 22px;max-width:720px}.hero p{font-size:1.13rem;color:#e0ece4;max-width:630px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:29px}.btn-outline{display:inline-block;border:1px solid #c9dfd1;color:#fff;padding:11px 18px;border-radius:7px;text-decoration:none;font-weight:700}.roof-visual{min-height:300px;display:grid;place-items:center}.roof-card{width:min(100%,360px);padding:27px;border:1px solid #ffffff38;border-radius:20px;background:#ffffff12;backdrop-filter:blur(5px);transform:rotate(2deg)}.sun{font-size:3.4rem}.roof-lines{height:95px;margin:15px 0;background:repeating-linear-gradient(0deg,#b7d77b 0 5px,#6e9b56 5px 10px);clip-path:polygon(0 28%,50% 0,100% 28%,100% 100%,0 100%);border-radius:5px}.roof-card strong{font-size:1.15rem}.roof-card span{display:block;color:#dce9df;font-size:.9rem}
+    section{padding:76px 0}.section-tag{color:var(--green2);font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:.76rem}.section-title{font-size:clamp(2rem,4vw,3rem);line-height:1.12;letter-spacing:-.035em;color:var(--green);margin:10px 0 17px}.lead{font-size:1.08rem;color:var(--muted);max-width:760px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.note{background:var(--cream);border-left:4px solid var(--lime);padding:24px;border-radius:0 12px 12px 0;color:#405148}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:35px}.card{border:1px solid var(--line);border-radius:14px;padding:25px;background:#fff}.card-icon{width:48px;height:48px;border-radius:13px;background:var(--cream);display:grid;place-items:center;font-size:1.5rem}.card h3{color:var(--green);margin:17px 0 8px}.card p{color:var(--muted);margin:0}.soft{background:var(--cream)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:34px}.step{padding:22px 0;border-top:2px solid #cbd9c8}.step b{color:var(--green2);font-size:.8rem;letter-spacing:.12em}.step h3{margin:8px 0;color:var(--green)}.step p{color:var(--muted);margin:0}.stage{display:flex;gap:18px;align-items:flex-start;background:var(--green);color:white;padding:30px;border-radius:16px;margin-top:30px}.stage .dot{font-size:1.7rem}.stage p{color:#dce9df;margin:6px 0 0}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px}.contact-box{background:var(--cream);padding:28px;border-radius:14px}.contact-box a{color:var(--green2);font-weight:700;text-decoration:none}.contact-line{margin:14px 0}.contact-line small{display:block;color:var(--muted);text-transform:uppercase;font-size:.72rem;letter-spacing:.1em;font-weight:700}
+    footer{background:#0d2d26;color:#d7e5dc;padding:27px 0;font-size:.88rem}footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}footer a{color:var(--lime);text-decoration:none}
+    @media(max-width:800px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero{padding:68px 0}.roof-visual{min-height:230px}.cards,.steps{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:white;padding:20px 5%;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}.nav-cta{display:none}}
+  </style>
+</head>
+<body>
+  <div class="topbar"><div class="wrap"><span>Malawi-based climate technology initiative</span><span>Innovation for cooler, more comfortable buildings</span></div></div>
+  <header><nav class="wrap">
+    <a class="brand" href="#home"><span class="brand-mark">☀</span><span>COOLROOF AFRICA<small>CLIMATE TECHNOLOGY</small></span></a>
+    <button class="menu" aria-label="Open navigation" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
+    <div class="navlinks"><a href="#about">About</a><a href="#technology">Our Technology</a><a href="#approach">Our Approach</a><a href="#research">Innovation</a><a href="#contact">Contact</a></div>
+    <a class="nav-cta" href="#contact">Partner with us</a>
+  </nav></header>
+  <main>
+    <section class="hero" id="home"><div class="wrap hero-grid">
+      <div><div class="eyebrow">A cooler future starts at the roof</div><h1>Cooler spaces.<br>Stronger communities.</h1>
+        <p>We are developing practical, affordable roof solutions designed to help reduce heat entering buildings and improve indoor thermal comfort across Malawi and Africa.</p>
+        <div class="hero-actions"><a class="btn" href="#technology">Explore our idea</a><a class="btn-outline" href="#contact">Connect with us</a></div>
+      </div>
+      <div class="roof-visual"><div class="roof-card"><div class="sun">☀️</div><div class="roof-lines"></div><strong>COOLROOF HOME KIT</strong><span>Reflective roof coating + passive ventilation concept</span></div></div>
+    </div></section>
+    <section id="about"><div class="wrap about-grid">
+      <div><div class="section-tag">Who we are</div><h2 class="section-title">Local innovation for a warming world.</h2><p class="lead">COOLROOF AFRICA is a Malawi-based climate technology initiative focused on exploring accessible ways to make homes and community buildings more comfortable in hot conditions.</p></div>
+      <div class="note"><strong>Our mission</strong><p>To develop and validate affordable, practical roof-cooling solutions that can support households, schools, clinics, churches and small businesses.</p><strong>Our starting point</strong><p>We are beginning with corrugated iron and galvanised metal roofing, which is widely used and can become hot under strong sunlight.</p></div>
+    </div></section>
+    <section class="soft" id="technology"><div class="wrap">
+      <div class="section-tag">Our concept</div><h2 class="section-title">Introducing the COOLROOF HOME KIT</h2><p class="lead">A proposed combination of two complementary features. The concept is at an early development stage and will be tested before performance claims are made.</p>
+      <div class="cards">
+        <article class="card"><div class="card-icon">🎨</div><h3>Reflective roof coating</h3><p>A light-coloured, reflective coating concept intended to reflect more sunlight from the roof surface and limit heat absorption.</p></article>
+        <article class="card"><div class="card-icon">🌬️</div><h3>Passive roof ventilation</h3><p>A ventilation concept designed to help hot air escape from roof spaces without relying on powered fans.</p></article>
+        <article class="card"><div class="card-icon">🏠</div><h3>One practical kit</h3><p>Our goal is to develop a solution that is understandable, maintainable and suitable for local building conditions.</p></article>
+      </div>
+    </div></section>
+    <section id="approach"><div class="wrap">
+      <div class="section-tag">How we plan to develop it</div><h2 class="section-title">Test carefully. Improve locally. Scale responsibly.</h2>
+      <div class="steps">
+        <div class="step"><b>01 / DESIGN</b><h3>Build a small roof model</h3><p>Prepare an experimental model using corrugated metal roofing and the proposed coating and ventilation features.</p></div>
+        <div class="step"><b>02 / TEST</b><h3>Measure and compare</h3><p>Compare roof-surface and indoor-model temperatures under similar conditions, record observations and improve the design.</p></div>
+        <div class="step"><b>03 / VALIDATE</b><h3>Learn with users</h3><p>Use test findings and feedback from potential users to guide product refinement and any future pilot.</p></div>
+      </div>
+      <div class="stage"><div class="dot">🔬</div><div><strong>Current development stage: concept and prototype planning</strong><p>COOLROOF AFRICA has not yet established independently verified product performance. Prototype construction and testing are planned as the next development steps.</p></div></div>
+    </div></section>
+    <section class="soft" id="research"><div class="wrap about-grid">
+      <div><div class="section-tag">Research & innovation</div><h2 class="section-title">Evidence before big claims.</h2><p class="lead">We aim to use simple, transparent testing to understand how the proposed system performs in Malawi's local conditions.</p></div>
+      <div><h3 style="color:var(--green)">What we want to learn</h3><ul><li>How different roof surfaces respond to sunlight.</li><li>Whether the coating can reduce roof-surface heating.</li><li>How passive ventilation affects temperatures in a roof space.</li><li>Which materials and installation methods are practical and affordable.</li></ul></div>
+    </div></section>
+    <section id="contact"><div class="wrap contact-grid">
+      <div><div class="section-tag">Work with us</div><h2 class="section-title">Let's build a cooler future together.</h2><p class="lead">We welcome conversations with climate innovators, researchers, universities, community organisations, potential customers, mentors and funding partners.</p></div>
+      <div class="contact-box"><h3 style="color:var(--green);margin-top:0">Contact COOLROOF AFRICA</h3>
+        <div class="contact-line"><small>Founder</small><strong>Pemphero Benard</strong></div>
+        <div class="contact-line"><small>Initiative</small><strong>Infinity Innovators Hub</strong></div>
+        <div class="contact-line"><small>Location</small><strong>Lilongwe, Malawi</strong></div>
+        <div class="contact-line"><small>Email</small><a href="mailto:benardpemphero1@gmail.com">benardpemphero1@gmail.com</a></div>
+        <div class="contact-line"><small>Phone</small><a href="tel:+265985602247">+265 985 602 247</a></div>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="wrap"><span>© <span id="year"></span> COOLROOF AFRICA. All rights reserved.</span><span>Designed in Malawi for a cooler future.</span></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));</script>
+</body>
+</html>
